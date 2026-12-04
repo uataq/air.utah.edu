@@ -299,12 +299,10 @@ html[data-theme="dark"] .leaflet-control-attribution { background: rgba(34,37,39
 html[data-theme="dark"] .leaflet-popup-close-button { color: var(--dark-muted) !important; }
 html[data-theme="dark"] .leaflet-popup-diagnostic-button { color: #666 !important; }
 html[data-theme="dark"] .leaflet-tooltip { color: #111; }
-/* the SCIF and LAIR logos have dark text: set them on a light backing */
-html[data-theme="dark"] .map-logos {
-  background: rgba(255,255,255,0.85);
-  border-radius: 6px;
-  padding: 4px 8px;
-}
+/* the LAIR logo has dark text: dark mode shows its white version */
+.logo-dark { display: none; }
+html[data-theme="dark"] .logo-light { display: none; }
+html[data-theme="dark"] .logo-dark { display: inline; }
 /* flexdashboard paints these white with more specific rules of its own */
 html[data-theme="dark"] .tab-content > .tab-pane,
 html[data-theme="dark"] .bootstrap-table thead,

@@ -233,7 +233,8 @@ map
 <img src="https://air.utah.edu/img/SCIF_logo.png" style="width: 130px;">
 </a>
 <a href="http://lair.utah.edu">
-<img src="https://air.utah.edu/img/LAIR_logo.png" style="width: 250px;">
+<img class="logo-light" src="https://air.utah.edu/img/LAIR_logo.png" style="width: 250px;">
+<img class="logo-dark" src="https://air.utah.edu/img/LAIR_logo_white.png" style="width: 250px;">
 </a>
 </div>
 
